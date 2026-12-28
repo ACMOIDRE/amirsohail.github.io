@@ -126,7 +126,7 @@ summary:hover { color: var(--text); }
 /* Contact */
 .contact { background: var(--raised); }
 .contact > div { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; }
-.contact img { width: 15rem; height: auto; border-radius: 3px; }
+.contact img { width: 15rem; height: auto; border-radius: 50%; }
 .email { display: inline-block; margin-top: 1.25rem; font-size: clamp(1.25rem, 3.4vw, 2.25rem); font-weight: 600; font-stretch: 75%; overflow-wrap: anywhere; }
 .elsewhere { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin-top: 1.25rem; padding: 0; list-style: none; }
 
